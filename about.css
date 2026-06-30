@@ -1,0 +1,144 @@
+
+* {
+    font-family: "Caveat Brush", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+body {
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(#000000,#e19c87);
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: transparent;
+    padding: 1rem 2rem;
+    
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between; /* Space between logo and nav links */
+    align-items: center;
+}
+
+.logo img {
+    width: 72px; /* Adjust the logo size */
+    height:60px;
+    padding: 10px;
+    padding-left: 50px;
+}
+
+.navbar-links {
+    display: flex;
+    justify-content: flex-end;
+    width: 40%;
+    margin-right: 50px;
+}
+
+.navbar a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #feb47b;
+}
+
+/* Section Styling */
+.about {
+    padding: 5rem 2rem 2rem 2rem; /* Added padding at the top to prevent overlap with navbar */
+    text-align: center;
+    color: #fff;
+    
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 800px;
+}
+
+.stat {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    padding: 2rem;
+    margin: 1rem;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.stat h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.count {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+    animation: scrollUp 2s ease-in-out forwards;
+    overflow: hidden;
+}
+
+/* Specific animation for each stat */
+.year {
+    animation-duration: 3s;
+}
+
+.visitors {
+    animation-duration: 3.5s;
+}
+
+.orders {
+    animation-duration: 4s;
+}
+
+.outlets {
+    animation-duration: 4.5s;
+}
+
+/* Keyframe for animating the numbers upwards */
+@keyframes scrollUp {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.footer {
+    background: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+}
+.about p{
+    padding-left: 150px;
+    padding-right: 150px;
+    font-size: larger;
+}

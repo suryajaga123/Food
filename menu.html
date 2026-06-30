@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Byte and Bite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Gloria+Hallelujah&family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Logo" style="width: 72px; height: 60px;">
+            </div>
+            <div class="header-right">
+                <nav class="navbar">
+                    <a href="index.html">Home</a>
+                    <a href="menu.html" class="active">Menu</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input type="text" id="search-bar" placeholder="Search for meals...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Cart and Location Icons below Navbar -->
+        <div class="cart-location">
+            <a href="#" id="location-icon" class="icon-link">
+                <i class="fas fa-map-marker-alt"></i>
+            </a>
+            <a href="cart.html" id="cart-icon" class="icon-link">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <aside class="categories">
+            <h2>Categories</h2>
+            <ul>
+                <li>Breakfast</li>
+                <li>Biriyani</li>
+                <li>Fast foods</li>
+                <li>Meals</li>
+                <li>Ice-creams & Deserts</li>
+                <li>Cooldrinks</li>
+            </ul>
+        </aside>
+        <div class="menu-items">
+            <div class="menu-card" data-name="Iron-Man Omelette" data-price="100">
+                <img src="1.jpg" alt="Iron-Man Omelette">
+                <h3>Iron-Man Omelette</h3>
+                <p>
+                    <span class="discounted-price">₹100</span>
+                </p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="menu-card" data-name="Masala Omelette" data-price="99">
+                <img src="2.jpg" alt="Masala Omelette">
+                <h3>Masala Omelette</h3>
+                <p>₹99</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="menu-card" data-name="Meaty Omelette" data-price="120">
+                <img src="3.jpg" alt="Meaty Omelette">
+                <h3>Meaty Omelette</h3>
+                <p>₹120</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="menu-card" data-name="Cheese Omelette" data-price="110">
+                <img src="4.jpg" alt="Cheese Omelette">
+                <h3>Cheese Omelette</h3>
+                <p>₹110</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>
+            <div class="menu-card" data-name="Cheese Omelette" data-price="110">
+                <img src="5.jpg" alt="Cheese Omelette">
+                <h3>Biriyani</h3>
+                <p>₹110</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div> 
+            <div class="menu-card" data-name="Cheese Omelette" data-price="110">
+                <img src="6.jpg" alt="Cheese Omelette">
+                <h3>Burger</h3>
+                <p>₹110</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>  
+            <div class="menu-card" data-name="Cheese Omelette" data-price="110">
+                <img src="7.jpg" alt="Cheese Omelette">
+                <h3>Pizza</h3>
+                <p>₹110</p>
+                <button class="add-button">ADD</button>
+                <div class="quantity-controls" style="display: none;">
+                    <button class="decrease">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increase">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="menu.js"></script>
+</body>
+</html>
